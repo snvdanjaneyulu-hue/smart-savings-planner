@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Savings Planner - Achieve Your Financial Goals</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 2rem;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+        
+        .hero-buttons .btn {
+            width: auto;
+            padding: 1rem 2rem;
+            font-size: 1.125rem;
+        }
+        
+        .features {
+            background: white;
+            padding: 4rem 0;
+        }
+        
+        .features h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .feature-card {
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .feature-card i {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .feature-card h3 {
+            margin-bottom: 1rem;
+        }
+        
+        .feature-card p {
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="logo">SmartSavings</a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="login.html">Login</a>
+                <a href="register.html" class="btn">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Smart Savings & Goal Planner</h1>
+            <p>Take control of your financial future with personalized savings plans, smart suggestions, and goal tracking</p>
+            <div class="hero-buttons">
+                <a href="register.html" class="btn">Start Saving Today</a>
+                <a href="#features" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Why Choose SmartSavings?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i>💰</i>
+                    <h3>Smart Budgeting</h3>
+                    <p>Track your income and expenses to maximize your savings potential</p>
+                </div>
+                <div class="feature-card">
+                    <i>🎯</i>
+                    <h3>Goal Setting</h3>
+                    <p>Set and track multiple savings goals with target dates</p>
+                </div>
+                <div class="feature-card">
+                    <i>💡</i>
+                    <h3>Personalized Suggestions</h3>
+                    <p>Get occupation-specific savings tips and investment advice</p>
+                </div>
+                <div class="feature-card">
+                    <i>📊</i>
+                    <h3>Progress Tracking</h3>
+                    <p>Visualize your savings progress with interactive charts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

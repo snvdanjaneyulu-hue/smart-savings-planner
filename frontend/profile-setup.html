@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Your Profile - Smart Savings Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="logo">SmartSavings</a>
+            <div class="nav-links">
+                <a href="#" id="logout">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="profile-setup">
+        <h2>Complete Your Profile</h2>
+        <p style="text-align: center; margin-bottom: 2rem; color: #6b7280;">
+            Tell us about yourself to get personalized savings recommendations
+        </p>
+        
+        <form id="profileForm">
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name">
+            </div>
+            
+            <div class="form-group">
+                <label for="occupation">Occupation *</label>
+                <select id="occupation" name="occupation" required>
+                    <option value="">Select your occupation</option>
+                    <option value="Technology">Technology</option>
+                    <option value="Healthcare">Healthcare</option>
+                    <option value="Education">Education</option>
+                    <option value="Business">Business/Entrepreneur</option>
+                    <option value="Retail">Retail</option>
+                    <option value="Manufacturing">Manufacturing</option>
+                    <option value="Construction">Construction</option>
+                    <option value="Transportation">Transportation</option>
+                    <option value="Hospitality">Hospitality</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="monthlyIncome">Monthly Income ($) *</label>
+                <input type="number" id="monthlyIncome" name="monthlyIncome" required min="0" step="0.01">
+            </div>
+            
+            <div class="form-group">
+                <label for="monthlyExpenses">Monthly Expenses ($) *</label>
+                <input type="number" id="monthlyExpenses" name="monthlyExpenses" required min="0" step="0.01">
+            </div>
+            
+            <div class="form-group">
+                <label for="savingsGoal">Savings Goal ($) *</label>
+                <input type="number" id="savingsGoal" name="savingsGoal" required min="0" step="0.01">
+                <small style="color: #6b7280;">How much do you want to save?</small>
+            </div>
+            
+            <div class="form-group">
+                <label for="targetPeriod">Target Time Period (months) *</label>
+                <input type="number" id="targetPeriod" name="targetPeriod" required min="1" max="120">
+                <small style="color: #6b7280;">In how many months do you want to achieve this goal?</small>
+            </div>
+            
+            <button type="submit" class="btn">Save and Continue</button>
+        </form>
+    </div>
+
+    <script src="js/profile.js"></script>
+</body>
+</html>

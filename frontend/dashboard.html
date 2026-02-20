@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Smart Savings Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="logo">SmartSavings</a>
+            <div class="nav-links">
+                <span id="userDisplay">Welcome, <span id="username"></span></span>
+                <a href="#" id="logout">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container dashboard">
+        <!-- Welcome Card -->
+        <div class="welcome-card">
+            <h1>Your Savings Dashboard</h1>
+            <p id="greeting">Track your progress and get personalized recommendations</p>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Monthly Income</h3>
+                <div class="value" id="monthlyIncome">$0</div>
+                <div class="subtitle">After tax</div>
+            </div>
+            
+            <div class="stat-card">
+                <h3>Monthly Expenses</h3>
+                <div class="value" id="monthlyExpenses">$0</div>
+                <div class="subtitle">Essential + discretionary</div>
+            </div>
+            
+            <div class="stat-card">
+                <h3>Monthly Savings</h3>
+                <div class="value" id="monthlySavings">$0</div>
+                <div class="subtitle">Income - Expenses</div>
+            </div>
+            
+            <div class="stat-card">
+                <h3>Savings Goal</h3>
+                <div class="value" id="savingsGoal">$0</div>
+                <div class="subtitle" id="targetPeriod">Target: 0 months</div>
+            </div>
+        </div>
+
+        <!-- Progress Section -->
+        <div class="welcome-card">
+            <h2>Your Savings Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+                </div>
+                <p id="progressText">0% of goal achieved</p>
+            </div>
+            
+            <div id="timelineAlert" class="alert" style="display: none;"></div>
+        </div>
+
+        <!-- Savings Suggestions -->
+        <div class="welcome-card">
+            <h2>Personalized Savings Suggestions</h2>
+            <div id="suggestions" class="suggestions-grid">
+                <!-- Suggestions will be loaded here -->
+            </div>
+        </div>
+
+        <!-- Add New Goal Form -->
+        <div class="welcome-card">
+            <h2>Create New Savings Goal</h2>
+            <form id="goalForm">
+                <div class="form-group">
+                    <label for="goalName">Goal Name</label>
+                    <input type="text" id="goalName" name="goalName" required>
+                </div>
+                <div class="form-group">
+                    <label for="targetAmount">Target Amount ($)</label>
+                    <input type="number" id="targetAmount" name="targetAmount" required min="0" step="0.01">
+                </div>
+                <div class="form-group">
+                    <label for="targetDate">Target Date</label>
+                    <input type="date" id="targetDate" name="targetDate" required>
+                </div>
+                <button type="submit" class="btn">Create Goal</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
